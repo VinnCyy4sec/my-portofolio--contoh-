@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlantis Dev | Software Architect & Game Alchemist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&family=Space+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="canvas-container">
+        <canvas id="visualizerCanvas"></canvas>
+        <div class="mesh-gradient"></div>
+        <div class="cyber-grid"></div>
+        <div class="noise"></div>
+    </div>
+
+    <div class="cursor-dot"></div>
+
+    <nav class="glass-nav reveal-down">
+        <div class="nav-container">
+            <div class="minimal-logo"><span></span></div>
+            <ul class="nav-links">
+                <li><a href="#home">/Index</a></li>
+                <li><a href="#about">/Identity</a></li>
+                <li><a href="#projects">/Works</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="mono-text">MY PORTOFOLIO = SYSTEM STATUS: ONLINE // EST. 2026</p>
+                <div class="glitch-wrapper">
+                    <h1 class="main-title glitch" data-text="CODING THE FUTURE">
+                        CODING THE<br>
+                        <span class="outline-text">FUTURE</span>
+                    </h1>
+                </div>
+                <p class="hero-desc reveal delay-1">Pelajar Rekayasa Perangkat Lunak yang berfokus pada <span>Game Dev</span> dan <span>Logic</span>.</p>
+                
+                <div class="hero-stats reveal delay-2">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="bento-section">
+            <div class="bento-container">
+                
+                <div class="bento-card profile-card reveal">
+                    <div class="profile-header">
+                        <div class="image-wrapper glow-anim">
+                            <img src="assets/foto.jpeg" alt="Foto Profil" class="profile-img-round">
+                        </div>
+                        <div class="profile-text">
+                            <h2>Aziz Chandra</h2>
+                            <p class="mono-text">Software Student</p>
+                        </div>
+                    </div>
+                    <a href="assets/cv.pdf" class="btn-cv" target="_blank">UNDUH CV LENGKAP</a>
+                </div>
+
+                <div class="bento-card score-card reveal">
+                    <span class="label">VOCATIONAL GRADE</span>
+                    <h3 class="big-num counter">99</h3>
+                    <p>Mata Pelajaran Kejuruan RPL</p>
+                </div>
+
+                <div class="bento-card bio-card reveal">
+                    <span class="label">PRIMARY PROJECT</span>
+                    <h3>The Atlantis: Nusantara</h3>
+                    <p>Membawa mitologi lokal ke mesin game modern (Unity/Godot).</p>
+                </div>
+
+                <div class="bento-card tech-tags-card reveal">
+                    <span class="label">EXPERTISE UNIVERSE</span>
+                    <div class="skills-grid">
+                        <span>Unity/Godot</span>
+                        <span>C#/Lua</span>
+                        <span>PHP/MySQL</span>
+                        <span>Fullstack</span>
+                        <span>UI/UX</span>
+                        <span>AI Mechanics</span>
+                        <span>Hardware Mod</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="projects" class="works-section">
+            <h2 class="section-title">Latest / Works</h2>
+            <div class="project-list">
+                <div class="project-item reveal">
+                    <div class="p-header">
+                        <span class="p-num">01</span>
+                        <h3>The Atlantis: Nusantara</h3>
+                    </div>
+                    <p>RPG Fantasi bertema budaya Indonesia (In Development).</p>
+                    <div class="p-tags"><span>RPG</span><span>Nusantara</span><span>New</span><span>On Going</span></div>
+                </div>
+                <div class="project-item reveal">
+                    <div class="p-header">
+                        <span class="p-num">02</span>
+                        <h3>Bonnydoo The Lost Forest: Horror</h3>
+                    </div>
+                    <p>Game horor psikologis dengan AI monster yang adaptif.</p>
+                    <div class="p-tags"><span>Horror</span><span>AI</span><span>On Going</span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="audio-widget reveal-up">
+        <div class="audio-info">
+            <span class="track-name">Background Music</span>
+            <div class="visualizer-mini"><span></span><span></span><span></span></div>
+        </div>
+        <button id="playBtn"><i class="fas fa-play"></i></button>
+        <audio id="myAudio" src="assets/CODING TE FETURE.mp3" crossorigin="anonymous" loop></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
